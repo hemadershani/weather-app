@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Weather App</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <script src="https://kit.fontawesome.com/4e8d5e6c5d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">Weather Explorer</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="loading" class="loading hidden">Loading...</div>
+
+        <div id="weatherCard" class="weather-card hidden">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" class="main-icon" src="" alt="">
+            <p id="temperature" class="temp"></p>
+            <p id="description" class="desc"></p>
+
+            <div class="details">
+                <div class="detail-box">
+                    <i class="fas fa-tint"></i>
+                    <p id="humidity"></p>
+                </div>
+
+                <div class="detail-box">
+                    <i class="fas fa-wind"></i>
+                    <p id="wind"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="errorMessage" class="error hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
